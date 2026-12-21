@@ -1,0 +1,43 @@
+{
+ "note": "Inventory already promoted or present before the watcher started (15 Dec 2026). New ids/slugs on the live site that are not here get a promo post, then are added here.",
+ "listings": [
+  17,
+  19,
+  20,
+  21,
+  22,
+  23,
+  27,
+  30,
+  32,
+  33,
+  34,
+  40,
+  16,
+  14,
+  11,
+  9,
+  6,
+  4,
+  5,
+  3,
+  2,
+  1
+ ],
+ "projects": [
+  "pu08-punawale",
+  "pu09-punawale",
+  "ra01-ravet",
+  "ra02-ravet",
+  "ra03-ravet",
+  "ra04-ravet",
+  "ra06-ravet",
+  "metro-life-ultima-tower-b-tathawade",
+  "wa01-wakad",
+  "wa05-wakad",
+  "wa06-wakad"
+ ],
+ "posted": {
+  "metro-life-ultima-tower-b-tathawade": "2026-12-15 IG 17965810551057515 / FB 1421503297720908_122110322325573144"
+ }
+}

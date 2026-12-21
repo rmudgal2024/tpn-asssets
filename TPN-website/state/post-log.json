@@ -1,0 +1,54 @@
+{
+ "note": "One line per post made by the scheduled marketing runs (newest last). Used to avoid repeating topics and to keep to the daily slot plan.",
+ "posts": [
+  {
+   "date": "2026-12-14",
+   "slot": "evening",
+   "topic": "carpet area vs built-up carousel",
+   "ig": "18062614589807256"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "night",
+   "topic": "content calendar P01-P12 (map, Bunny, locality rents, trust, tag)"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "evening",
+   "topic": "new project: Metro Life Ultima Tower B",
+   "ig": "17965810551057515"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "night",
+   "topic": "NRI owners abroad: tenant, signing via POA, rent & upkeep carousel",
+   "ig": "18196729528408217",
+   "fb": "1421503297720908_122110432635573144",
+   "images": "social/auto/2026-12-15-nri-owners-abroad/"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "afternoon",
+   "topic": "buyer tip: resale flat documents to check before paying a token (carousel)",
+   "ig": "17930438676203515",
+   "fb": "1421503297720908_122110839783573144",
+   "images": "social/auto/2026-12-16-resale-token-checklist/"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "night",
+   "topic": "owner tip: what rental management ₹2,999 a year gets you (carousel)",
+   "ig": "18128445617063442",
+   "fb": "1421503297720908_122110994859573144",
+   "images": "social/auto/2026-12-16-owner-management-2999/"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning (make-up for missed 17 Dec evening run)",
+   "topic": "rental listings roundup: 6 live 2/3 BHK rentals (ids 20,14,17,9,27,23) carousel",
+   "ig": "18135818065762667",
+   "fb": "1421503297720908_122111670447573144",
+   "images": "social/auto/2026-12-18-west-pune-rentals/"
+  }
+ ]
+}
