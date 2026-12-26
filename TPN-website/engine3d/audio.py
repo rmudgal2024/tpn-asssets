@@ -52,13 +52,23 @@ for a in(t0,t1,t2,t3):add(a-.6,whoosh(),.55)
 def letters(a,n,st,big=.7):
     for i in range(n):add(a+i*st+.24,thud(),.28,(i/max(1,n-1)-.5)*.7)
     add(a+.26,boom(50,.6),big)
-for i,x in enumerate(c['top']):letters(t0+i*.22,len(x[0].replace(' ','')),.03)
-for r in range(10):add(t0+.55+r*.07+.28,bell(m(74+[0,2,4,7,9,12,14,16,19,21][r]),.25),.13)
-for j,x in enumerate(c['steps']):
-    k=x[2]-(c['steps'][j-1][2] if j else 0)
-    for i in range(k):
-        for q,f in((0,88),(.09,93)):add(t0+x[1]+i*.12+q,bell(m(f+2*i),1.1),.32)
-    add(t0+x[1]+.38,boom(52,.6),.6)
+ty=c.get('type','grid')
+if ty=='list':
+    for i,x in enumerate(c['top']):letters(t0+i*.22,len(x[0].replace(' ','')),.03)
+    for i in range(3):add(t0+1+i*.75-.25,whoosh(.45),.4,[-.5,.5][i%2]);add(t0+1.28+i*.75,boom(52,.6),.7);add(t0+1.4+i*.75,bell(m(81+[0,4,7][i]),1),.25)
+elif ty=='swap':
+    for i,x in enumerate(c['from']):letters(t0+i*.35,len(x[0].replace(' ','')),.05,.85)
+    add(t0+2.2,shatter(),.45)
+    for i,x in enumerate(c['to']):letters(t0+2.4+i*.35,len(x[0].replace(' ','')),.05,.95)
+    for i,n in enumerate([81,86,90]):add(t0+3.2+i*.08,bell(m(n),1.2),.2)
+else:
+    for i,x in enumerate(c['top']):letters(t0+i*.22,len(x[0].replace(' ','')),.03)
+    for r in range(10):add(t0+.55+r*.07+.28,bell(m(74+[0,2,4,7,9,12,14,16,19,21][r]),.25),.13)
+    for j,x in enumerate(c['steps']):
+        k=x[2]-(c['steps'][j-1][2] if j else 0)
+        for i in range(k):
+            for q,f in((0,88),(.09,93)):add(t0+x[1]+i*.12+q,bell(m(f+2*i),1.1),.32)
+        add(t0+x[1]+.38,boom(52,.6),.6)
 for i,x in enumerate(c['ans1']):letters(t1+i*.3,len(x[0].replace(' ','')),.045)
 X=t1+c['ansSwap']
 for i,x in enumerate(c['ans2']):letters(X+i*.42,len(x[0]),.07,1)

@@ -1,0 +1,96 @@
+{
+ "name": "r15-price-final",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "grid",
+ "seed": 14,
+ "hook": [
+  [
+   "“PRICE IS",
+   0
+  ],
+  [
+   "FINAL”",
+   0
+  ],
+  [
+   "REALLY?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET US",
+   0
+  ],
+  [
+   "ASK AGAIN",
+   1
+  ]
+ ],
+ "ansNote1": "Politely. With the right numbers.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "IT’S",
+   0
+  ],
+  [
+   "YOUR MOVE",
+   1
+  ]
+ ],
+ "climaxNote": "Asking costs nothing. Not asking might.",
+ "cta": [
+  "Tell us the flat.",
+  "We’ll do the asking."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "₹1.2 CRORE",
+   0,
+   0.95
+  ],
+  [
+   "FLAT?",
+   0,
+   0.72
+  ]
+ ],
+ "gridNote": "100 blocks = ₹1.2 crore",
+ "steps": [
+  [
+   "2% LESS",
+   2.0,
+   2,
+   "saves you ₹2,40,000"
+  ],
+  [
+   "5% LESS",
+   3.5,
+   5,
+   "saves you ₹6,00,000"
+  ]
+ ]
+}

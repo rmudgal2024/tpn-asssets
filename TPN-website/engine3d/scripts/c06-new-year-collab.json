@@ -1,0 +1,83 @@
+{
+ "name": "c06-new-year-collab",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 8,
+ "hook": [
+  [
+   "NEW YEAR.",
+   0
+  ],
+  [
+   "NEW REEL",
+   0
+  ],
+  [
+   "PARTNER?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET’S",
+   0
+  ],
+  [
+   "COLLAB",
+   1
+  ]
+ ],
+ "ansNote1": "Barter collab. Your style.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CREATE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Real homes in Wakad, Baner + Balewadi",
+ "climax": [
+  [
+   "READY",
+   0
+  ],
+  [
+   "TO START?",
+   1
+  ]
+ ],
+ "climaxNote": "Your next reel is one DM away.",
+ "cta": [
+  "Send your handle",
+  "+ 2 reels you love."
+ ],
+ "button": "DM us “COLLAB”",
+ "kw": "COLLAB",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "IN 2027",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "SHOOT HOMES",
+  "POST TOGETHER",
+  "REACH MORE"
+ ],
+ "note": "Both audiences see it.",
+ "cross": false
+}

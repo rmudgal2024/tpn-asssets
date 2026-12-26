@@ -1,0 +1,83 @@
+{
+ "name": "r13-token",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 12,
+ "hook": [
+  [
+   "ABOUT TO",
+   0
+  ],
+  [
+   "PAY THE",
+   0
+  ],
+  [
+   "TOKEN?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE CHECK",
+   0
+  ],
+  [
+   "THE PAPERS",
+   1
+  ]
+ ],
+ "ansNote1": "Then we negotiate the price.",
+ "ans2": [
+  [
+   "THEN",
+   0
+  ],
+  [
+   "YOU BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Ask us before you pay.",
+ "cta": [
+  "Found a flat?",
+  "Let’s check it first."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "CHECK FIRST",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "SALE DEED + INDEX II",
+  "OC CERTIFICATE",
+  "SOCIETY NOC"
+ ],
+ "note": "Before you pay a rupee.",
+ "cross": false
+}

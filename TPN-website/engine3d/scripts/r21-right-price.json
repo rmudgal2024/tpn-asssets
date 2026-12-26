@@ -1,0 +1,83 @@
+{
+ "name": "r21-right-price",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 4,
+ "hook": [
+  [
+   "SELLING?",
+   0
+  ],
+  [
+   "WHAT IS THE",
+   0
+  ],
+  [
+   "RIGHT PRICE?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE PRICE",
+   0
+  ],
+  [
+   "IT RIGHT",
+   1
+  ]
+ ],
+ "ansNote1": "Then we find and check buyers.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "SELL",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale flats across West Pune",
+ "climax": [
+  [
+   "STILL",
+   0
+  ],
+  [
+   "WAITING?",
+   1
+  ]
+ ],
+ "climaxNote": "Start with the right number.",
+ "cta": [
+  "Tell us your society + BHK.",
+  "We’ll talk price."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "SELL",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "LOOK AT",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "NEARBY DEALS",
+  "FLOOR + VIEW",
+  "CONDITION"
+ ],
+ "note": "Not only the online ads.",
+ "cross": false
+}

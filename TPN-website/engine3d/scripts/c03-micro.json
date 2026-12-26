@@ -1,0 +1,91 @@
+{
+ "name": "c03-micro",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "swap",
+ "seed": 3,
+ "hook": [
+  [
+   "MICRO",
+   0
+  ],
+  [
+   "INFLUENCER",
+   0
+  ],
+  [
+   "IN PUNE?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET’S",
+   0
+  ],
+  [
+   "COLLAB",
+   1
+  ]
+ ],
+ "ansNote1": "Barter collab, posted together.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CREATE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Real homes in Wakad, Baner + Balewadi",
+ "climax": [
+  [
+   "IT’S",
+   0
+  ],
+  [
+   "YOUR MOVE",
+   1
+  ]
+ ],
+ "climaxNote": "Micro-influencers welcome.",
+ "cta": [
+  "Send your handle",
+  "+ 2 reels you love."
+ ],
+ "button": "DM us “COLLAB”",
+ "kw": "COLLAB",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "from": [
+  [
+   "SMALL",
+   0
+  ],
+  [
+   "FOLLOWING?",
+   1
+  ]
+ ],
+ "fromNote": "Not a problem for us.",
+ "to": [
+  [
+   "GOOD",
+   0
+  ],
+  [
+   "REELS?",
+   1
+  ]
+ ],
+ "note": "That’s what we look for."
+}

@@ -1,0 +1,83 @@
+{
+ "name": "r05-hated-price",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 4,
+ "hook": [
+  [
+   "LOVED THE FLAT.",
+   0
+  ],
+  [
+   "HATED",
+   0
+  ],
+  [
+   "THE PRICE?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE DO",
+   0
+  ],
+  [
+   "THE TALKING",
+   1
+  ]
+ ],
+ "ansNote1": "You stay out of the haggling.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "IT’S",
+   0
+  ],
+  [
+   "YOUR MOVE",
+   1
+  ]
+ ],
+ "climaxNote": "Send us the flat you loved.",
+ "cta": [
+  "Send us the listing.",
+  "We’ll talk price."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "SEND US",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "THE LISTING",
+  "YOUR BUDGET",
+  "YOUR OFFER"
+ ],
+ "note": "We take it from there.",
+ "cross": false
+}

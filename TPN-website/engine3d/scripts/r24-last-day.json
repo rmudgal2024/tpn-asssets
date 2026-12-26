@@ -1,0 +1,83 @@
+{
+ "name": "r24-last-day",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 7,
+ "hook": [
+  [
+   "LAST DAY OF 2026.",
+   0
+  ],
+  [
+   "STILL LOOKING",
+   0
+  ],
+  [
+   "FOR A FLAT?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET US",
+   0
+  ],
+  [
+   "FIND IT",
+   1
+  ]
+ ],
+ "ansNote1": "We shortlist and negotiate.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "MOVE IN",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Start 2027 with one message.",
+ "cta": [
+  "Tell us your budget.",
+  "We’ll do the searching."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "2027 PLAN",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "SET THE BUDGET",
+  "PICK THE AREA",
+  "MESSAGE US"
+ ],
+ "note": "That’s the whole plan.",
+ "cross": false
+}

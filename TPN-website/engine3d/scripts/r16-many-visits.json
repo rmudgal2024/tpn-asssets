@@ -1,0 +1,91 @@
+{
+ "name": "r16-many-visits",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "swap",
+ "seed": 15,
+ "hook": [
+  [
+   "EVERY SUNDAY,",
+   0
+  ],
+  [
+   "SITE VISITS.",
+   0
+  ],
+  [
+   "STILL NO HOME?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "TELL US",
+   0
+  ],
+  [
+   "ONCE",
+   1
+  ]
+ ],
+ "ansNote1": "Area. Budget. BHK.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "MOVE IN",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Get your Sundays back.",
+ "cta": [
+  "Tell us once.",
+  "Visit only what fits."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "from": [
+  [
+   "TOO MANY",
+   0
+  ],
+  [
+   "VISITS",
+   1
+  ]
+ ],
+ "fromNote": "And still not the one.",
+ "to": [
+  [
+   "ONE",
+   0
+  ],
+  [
+   "SHORTLIST",
+   1
+  ]
+ ],
+ "note": "Only homes that fit you."
+}

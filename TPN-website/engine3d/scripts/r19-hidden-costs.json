@@ -1,0 +1,83 @@
+{
+ "name": "r19-hidden-costs",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 2,
+ "hook": [
+  [
+   "HIDDEN",
+   0
+  ],
+  [
+   "COSTS",
+   0
+  ],
+  [
+   "SCARE YOU?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "ASK US",
+   0
+  ],
+  [
+   "FIRST",
+   1
+  ]
+ ],
+ "ansNote1": "See the full cost before you decide.",
+ "ans2": [
+  [
+   "THEN",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "No surprises after the token.",
+ "cta": [
+  "Tell us the flat.",
+  "We’ll list the costs."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "ADD THESE",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "STAMP DUTY",
+  "REGISTRATION",
+  "SOCIETY CHARGES"
+ ],
+ "note": "On top of the flat price.",
+ "cross": false
+}

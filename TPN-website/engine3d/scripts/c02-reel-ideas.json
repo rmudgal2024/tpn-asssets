@@ -1,0 +1,83 @@
+{
+ "name": "c02-reel-ideas",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 2,
+ "hook": [
+  [
+   "RUNNING OUT",
+   0
+  ],
+  [
+   "OF REEL",
+   0
+  ],
+  [
+   "IDEAS?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE HAVE",
+   0
+  ],
+  [
+   "THE HOMES",
+   1
+  ]
+ ],
+ "ansNote1": "You bring the creativity.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CREATE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Real homes in Wakad, Baner + Balewadi",
+ "climax": [
+  [
+   "READY",
+   0
+  ],
+  [
+   "TO START?",
+   1
+  ]
+ ],
+ "climaxNote": "Your next reel is one DM away.",
+ "cta": [
+  "Send your handle",
+  "+ 2 reels you love."
+ ],
+ "button": "DM us “COLLAB”",
+ "kw": "COLLAB",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "SHOOT THIS",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "A HOME TOUR",
+  "A BALCONY VIEW",
+  "AN AREA GUIDE"
+ ],
+ "note": "Your camera. Your style.",
+ "cross": false
+}

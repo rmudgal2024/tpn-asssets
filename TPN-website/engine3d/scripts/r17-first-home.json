@@ -1,0 +1,83 @@
+{
+ "name": "r17-first-home",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 16,
+ "hook": [
+  [
+   "FIRST HOME?",
+   0
+  ],
+  [
+   "WHERE TO",
+   0
+  ],
+  [
+   "START?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "ASK US",
+   0
+  ],
+  [
+   "ANYTHING",
+   1
+  ]
+ ],
+ "ansNote1": "No question is too small.",
+ "ans2": [
+  [
+   "THEN",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "READY",
+   0
+  ],
+  [
+   "TO START?",
+   1
+  ]
+ ],
+ "climaxNote": "Your first step is a message.",
+ "cta": [
+  "Tell us your budget.",
+  "We’ll guide you."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "START WITH",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "YOUR BUDGET",
+  "THE AREA",
+  "THE PAPERS"
+ ],
+ "note": "In that order.",
+ "cross": false
+}

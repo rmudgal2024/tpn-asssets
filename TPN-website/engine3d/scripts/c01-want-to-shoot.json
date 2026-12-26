@@ -1,0 +1,83 @@
+{
+ "name": "c01-want-to-shoot",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 1,
+ "hook": [
+  [
+   "PUNE CREATORS!",
+   0
+  ],
+  [
+   "WANT A HOME",
+   0
+  ],
+  [
+   "TO SHOOT?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE OPEN",
+   0
+  ],
+  [
+   "THE DOORS",
+   1
+  ]
+ ],
+ "ansNote1": "2 and 3 BHK homes in West Pune.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CREATE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Real homes in Wakad, Baner + Balewadi",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Your next reel is one DM away.",
+ "cta": [
+  "Pune creators,",
+  "let’s make a reel."
+ ],
+ "button": "DM us “COLLAB”",
+ "kw": "COLLAB",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "BARTER COLLAB",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "REAL HOMES",
+  "YOUR STYLE",
+  "POST TOGETHER"
+ ],
+ "note": "30–60 second reels.",
+ "cross": false
+}

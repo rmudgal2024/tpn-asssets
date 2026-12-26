@@ -1,0 +1,83 @@
+{
+ "name": "c05-are-you-one",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 5,
+ "hook": [
+  [
+   "CALLING",
+   0
+  ],
+  [
+   "PUNE CREATORS.",
+   0
+  ],
+  [
+   "ARE YOU ONE?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET’S",
+   0
+  ],
+  [
+   "COLLAB",
+   1
+  ]
+ ],
+ "ansNote1": "Picking 10–15 Pune creators.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CREATE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Real homes in Wakad, Baner + Balewadi",
+ "climax": [
+  [
+   "STILL",
+   0
+  ],
+  [
+   "WAITING?",
+   1
+  ]
+ ],
+ "climaxNote": "Tag a creator who should see this.",
+ "cta": [
+  "Pune creators,",
+  "let’s make a reel."
+ ],
+ "button": "DM us “COLLAB”",
+ "kw": "COLLAB",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "DO YOU MAKE",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "HOME TOURS",
+  "LIFESTYLE REELS",
+  "PUNE VLOGS"
+ ],
+ "note": "Then we should talk.",
+ "cross": false
+}

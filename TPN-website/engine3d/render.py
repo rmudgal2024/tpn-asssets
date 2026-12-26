@@ -13,6 +13,6 @@ with sync_playwright() as p:
     for i,t in enumerate(sys.argv[3].split(',')):
       s=time.time();open(f'st/{i:02d}.jpg','wb').write(base64.b64decode(pg.evaluate('t=>grab(t)',float(t))));print(t,round(time.time()-s,2),flush=True)
   else:
-    f=sys.argv[4];ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-crf','18','-preset','veryfast','-pix_fmt','yuv420p','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','tmp_'+f],stdin=subprocess.PIPE)
+    f=sys.argv[4];ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-crf','22','-preset','fast','-pix_fmt','yuv420p','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','tmp_'+f],stdin=subprocess.PIPE)
     for i in range(round(a*30),round(b*30)): ff.stdin.write(base64.b64decode(pg.evaluate('t=>grab(t)',i/30)))
     ff.stdin.close();assert ff.wait()==0;os.rename('tmp_'+f,f)

@@ -1,0 +1,83 @@
+{
+ "name": "r07-nri-buy",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 6,
+ "hook": [
+  [
+   "IN DUBAI.",
+   0
+  ],
+  [
+   "WANT A FLAT",
+   0
+  ],
+  [
+   "IN PUNE?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE",
+   0
+  ],
+  [
+   "HANDLE IT",
+   1
+  ]
+ ],
+ "ansNote1": "One person, start to finish.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "For NRIs buying in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Pune is one message away.",
+ "cta": [
+  "Tell us area + budget.",
+  "We’ll be there for you."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "NRI",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "FROM ABROAD",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "VIDEO WALKTHROUGH",
+  "PAPERS CHECKED",
+  "PRICE NEGOTIATED"
+ ],
+ "note": "All on WhatsApp.",
+ "cross": false
+}

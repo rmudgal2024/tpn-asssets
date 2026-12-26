@@ -1,0 +1,83 @@
+{
+ "name": "r12-resale-or-new",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 11,
+ "hook": [
+  [
+   "RESALE",
+   0
+  ],
+  [
+   "OR NEW",
+   0
+  ],
+  [
+   "LAUNCH?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "WE",
+   0
+  ],
+  [
+   "COMPARE",
+   1
+  ]
+ ],
+ "ansNote1": "Both options, side by side.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CHOOSE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "IT’S",
+   0
+  ],
+  [
+   "YOUR MOVE",
+   1
+  ]
+ ],
+ "climaxNote": "Ask us which one fits you.",
+ "cta": [
+  "Tell us your budget.",
+  "We’ll compare both."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "COMPARE",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "TOTAL COST",
+  "MOVE-IN DATE",
+  "LOCATION"
+ ],
+ "note": "Not just the price per sq ft.",
+ "cross": false
+}

@@ -1,0 +1,83 @@
+{
+ "name": "r18-2-or-3bhk",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 1,
+ "hook": [
+  [
+   "2 BHK",
+   0
+  ],
+  [
+   "OR",
+   0
+  ],
+  [
+   "3 BHK?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET US",
+   0
+  ],
+  [
+   "COMPARE",
+   1
+  ]
+ ],
+ "ansNote1": "Both sizes, side by side.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CHOOSE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "IT’S",
+   0
+  ],
+  [
+   "YOUR MOVE",
+   1
+  ]
+ ],
+ "climaxNote": "Tell us how you live.",
+ "cta": [
+  "Tell us your budget.",
+  "We’ll compare both."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "ASK YOURSELF",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "FAMILY SIZE",
+  "WORK FROM HOME",
+  "5-YEAR PLAN"
+ ],
+ "note": "Then look at the price.",
+ "cross": false
+}

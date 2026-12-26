@@ -1,0 +1,83 @@
+{
+ "name": "r04-same-flats",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "list",
+ "seed": 3,
+ "hook": [
+  [
+   "SAME 3 FLATS",
+   0
+  ],
+  [
+   "FROM EVERY",
+   0
+  ],
+  [
+   "BROKER?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "ONE",
+   0
+  ],
+  [
+   "SHORTLIST",
+   1
+  ]
+ ],
+ "ansNote1": "Matched to your area and budget.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "CHOOSE",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Your next home is one message away.",
+ "cta": [
+  "Tell us once.",
+  "See only what fits."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "top": [
+  [
+   "SOUND FAMILIAR?",
+   0,
+   0.8
+  ]
+ ],
+ "items": [
+  "OVER BUDGET",
+  "WRONG AREA",
+  "ALREADY SOLD"
+ ],
+ "note": "Your weekend, gone.",
+ "cross": true
+}

@@ -1,0 +1,91 @@
+{
+ "name": "r11-new-year-rent",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "type": "swap",
+ "seed": 10,
+ "hook": [
+  [
+   "NEW YEAR.",
+   0
+  ],
+  [
+   "SAME OLD",
+   0
+  ],
+  [
+   "RENT?",
+   1
+  ]
+ ],
+ "ans1": [
+  [
+   "LET’S",
+   0
+  ],
+  [
+   "FIND IT",
+   1
+  ]
+ ],
+ "ansNote1": "Tell us your budget once.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "MOVE IN",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "climax": [
+  [
+   "READY",
+   0
+  ],
+  [
+   "TO START?",
+   1
+  ]
+ ],
+ "climaxNote": "Start 2027 with one message.",
+ "cta": [
+  "Happy New Year!",
+  "Let’s find your home."
+ ],
+ "button": "thepropnegotiators.com",
+ "kw": "HOME",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "from": [
+  [
+   "2026",
+   0
+  ],
+  [
+   "RENTED",
+   1
+  ]
+ ],
+ "fromNote": "Someone else’s home.",
+ "to": [
+  [
+   "2027",
+   0
+  ],
+  [
+   "YOUR KEYS?",
+   1
+  ]
+ ],
+ "note": "Make this the year."
+}
