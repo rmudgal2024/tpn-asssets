@@ -1,0 +1,29 @@
+{
+  "name": "v2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/abril-fatface": "^6.0.0",
+    "@fontsource/alfa-slab-one": "^6.0.0",
+    "@fontsource/bebas-neue": "^6.0.0",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "@fontsource/bungee": "^6.0.0",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/pacifico": "^6.0.0",
+    "@fontsource/permanent-marker": "^6.0.0",
+    "@fontsource/righteous": "^6.0.0",
+    "@fontsource/rubik-mono-one": "^6.0.0",
+    "@fontsource/space-mono": "^6.0.0",
+    "@fontsource/titan-one": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "opentype.js": "^2.0.2",
+    "three": "^0.188.0"
+  }
+}
