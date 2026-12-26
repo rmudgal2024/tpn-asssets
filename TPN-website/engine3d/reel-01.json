@@ -1,0 +1,93 @@
+{
+ "name": "TPN-reel-01-price",
+ "t": [
+  2.5,
+  7.5,
+  11.5,
+  14.5
+ ],
+ "dur": 19,
+ "hook": [
+  [
+   "COULDN’T BUY",
+   0
+  ],
+  [
+   "BECAUSE OF",
+   0
+  ],
+  [
+   "THE PRICE?",
+   1
+  ]
+ ],
+ "top": [
+  [
+   "₹1 CRORE",
+   0,
+   1.15
+  ],
+  [
+   "FLAT?",
+   0,
+   0.8
+  ]
+ ],
+ "gridNote": "100 blocks = ₹1 crore",
+ "steps": [
+  [
+   "1% LESS",
+   2.0,
+   1,
+   "saves you ₹1,00,000"
+  ],
+  [
+   "3% LESS",
+   3.5,
+   3,
+   "saves you ₹3,00,000"
+  ]
+ ],
+ "ans1": [
+  [
+   "LET US",
+   0
+  ],
+  [
+   "NEGOTIATE",
+   1
+  ]
+ ],
+ "ansNote1": "We talk price with the seller for you.",
+ "ans2": [
+  [
+   "YOU",
+   0
+  ],
+  [
+   "BUY",
+   1
+  ]
+ ],
+ "ansSwap": 1.75,
+ "ansNote2": "Resale + new homes in West Pune",
+ "cta": [
+  "Tell us your budget.",
+  "We’ll do the talking."
+ ],
+ "button": "thepropnegotiators.com",
+ "rera": [
+  "In association with SQUAREAN CONSULTING · MahaRERA A031262502605"
+ ],
+ "climax": [
+  [
+   "WHAT ARE YOU",
+   0
+  ],
+  [
+   "WAITING FOR?",
+   1
+  ]
+ ],
+ "climaxNote": "Your next home is one message away."
+}
